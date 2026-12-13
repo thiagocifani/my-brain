@@ -1,0 +1,14 @@
+{
+  "name": "my-brain",
+  "description": "My working knowledge as Claude skills: how I design, build, test and ship software.",
+  "owner": {
+    "name": "Thiago Cifani"
+  },
+  "plugins": [
+    {
+      "name": "brain",
+      "source": "./brain",
+      "description": "How I build SaaS: architecture, stack, ticket-to-PR workflow, testing and code style."
+    }
+  ]
+}

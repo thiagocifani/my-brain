@@ -1,0 +1,8 @@
+{
+  "name": "brain",
+  "description": "How I build SaaS: architecture, stack, ticket-to-PR workflow, testing and code style.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Thiago Cifani"
+  }
+}
