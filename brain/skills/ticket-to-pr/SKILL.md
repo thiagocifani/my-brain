@@ -11,12 +11,26 @@ Every piece of work starts as a Linear ticket and ends as a GitHub pull request.
 
 1. **Read the ticket in Linear.** If the work has no ticket, create one first.
 2. **Estimate the size.** If the change will touch more than 15 to 20 files, split it before writing code (see below).
-3. **Branch** from the default branch, with the ticket id in the branch name.
+3. **Branch** from the default branch, named as described under "Branch name" below.
 4. **Implement with TDD**, following the `testing` skill.
 5. **Run lint and the full test suite locally** before every push. Fix every failure; do not push red.
 6. **Check the data cleaner** (see below).
 7. **Push to GitHub and open the PR** using the format below.
 8. **Watch CI on GitHub.** The work is not done until CI and any quality checks (coverage, static analysis, security scan) are green. Fix failures on the same branch.
+
+## Branch name
+
+`<user>/<ticket-id>/<short-title>`, all lowercase, three parts separated by slashes:
+
+```
+thiago/estm-2731/rcm-dashboard-totals-by-week-clinic-and-ecm
+```
+
+- `<user>`: my handle, `thiago`.
+- `<ticket-id>`: the Linear id, lowercase (`estm-2731`), as its own path segment.
+- `<short-title>`: the ticket title as a hyphenated slug.
+
+Linear's suggested branch name joins the id and the title with a hyphen (`thiago/estm-2731-rcm-dashboard-...`). Do not use it as given: put a slash after the ticket id. When one ticket needs a branch in more than one repository, use the same name in each.
 
 ## PR size limit
 
